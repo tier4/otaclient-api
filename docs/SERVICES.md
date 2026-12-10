@@ -278,6 +278,7 @@ Request
 | release_name | [string](#string) |  |  |
 | release_id | [string](#string) |  |  |
 | image_id | [string](#string) |  |  |
+| standby_image_id | [string](#string) |  |  |
 | ota_status | [StatusOta](#OtaClientV2-StatusOta) |  | --- dynamic ECU status: 11~ --- // |
 | failure_type | [FailureType](#OtaClientV2-FailureType) | optional | when ota_status is FAILURE/ROLLBACK_FAILURE, failure_type, failure_reason should be set |
 | failure_reason | [string](#string) | optional |  |
