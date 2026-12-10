@@ -258,11 +258,7 @@ message StatusResponseEcuV2 {
   string release_name = 4;
   string release_id = 5;
   string image_id = 6;
-  // image id of the standby slot, the base an image delta is applied on.
-  // Set only on a partition-based layout. Empty when it is not known,
-  // including while an update is writing the standby slot.
-  string standby_image_id = 7;
-  reserved 8 to 10;
+  reserved 7 to 10;
 
   // --- dynamic ECU status: 11~ --- //
   StatusOta ota_status = 11;
@@ -276,6 +272,11 @@ message StatusResponseEcuV2 {
   optional UpdateStatus update_status = 15;
   // reserved for <rollback status> in the future
   reserved 16;
+
+  // image id of the standby slot, the base an image delta is applied on.
+  // Set only on a partition-based layout. Empty when it is not known,
+  // including while an update is writing the standby slot.
+  string standby_image_id = 17;
 }
 
 message UpdateStatus {
