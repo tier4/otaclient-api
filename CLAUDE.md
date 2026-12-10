@@ -35,13 +35,13 @@ There are no tests in this repository — it is a pure API/proto definition pack
 
 ## Key Constraints
 
-- **Python 3.8** is the minimum supported version (target for black, pyright).
+- **Python 3.10** is the minimum supported version (target for black, pyright).
 - **grpcio-tools is pinned to 1.57.x** for Agent compatibility — do not update.
 - **Never edit files in `src/otaclient_pb2/v2/`** — they are auto-generated from proto definitions.
 - Version is managed dynamically via `hatch-vcs` from git tags.
 
 ## Code Style
 
-- **black** (line-length 88, target py38) and **ruff** for Python formatting/linting.
+- **black** (line-length 88, target py310) and **ruff** for Python formatting/linting.
 - **markdownlint** for markdown files (`.markdownlint.yaml` config).
 - Generated protobuf files are excluded from all linting.

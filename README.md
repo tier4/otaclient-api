@@ -62,7 +62,7 @@ response = stub.Status(otaclient_v2_pb2.StatusRequest())
 
 ## Requirements
 
-- Python >= 3.8
+- Python >= 3.10
 
 ## License
 

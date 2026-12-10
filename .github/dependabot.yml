@@ -7,6 +7,9 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 7
+    ignore:
+      # held below 82 for grpcio-tools 1.57, see pyproject.toml
+      - dependency-name: "setuptools"
 
   - package-ecosystem: "github-actions"
     directory: "/"
